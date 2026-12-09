@@ -1,6 +1,6 @@
 # hildejk.xyz
 
-Plain HTML. No build step, nothing to install. Whatever is in this repository is what the website shows.
+Plain HTML, nothing to install. Whatever is in this repository is what the website shows; the one exception is the CV PDF, which GitHub rebuilds from `cv/hjk_cv.tex` each time the site is published.
 
 ## How to edit
 
@@ -16,6 +16,7 @@ Plain HTML. No build step, nothing to install. Whatever is in this repository is
 | Teaching      | `teaching/index.html`       |
 | Mentoring     | `mentoring/index.html`      |
 | CV            | `cv/index.html`             |
+| CV (PDF)      | `cv/hjk_cv.tex`             |
 | Contact       | `contact/index.html`        |
 | Colors, fonts | `style.css`                 |
 
@@ -61,9 +62,9 @@ Optional: add the site to [Google Search Console](https://search.google.com/sear
 
 **Add a paper by hand.** In `publications/index.html`, copy an existing `<li> … </li>` block, paste it at the top of the right section, and change the details. There is a ready-to-copy example in a comment at the top of the list.
 
-**Add a student.** In `mentoring/index.html`, copy one `<li> … </li>` line and edit it.
+**Add a student.** In `mentoring/index.html`, copy one `<li> … </li>` line and edit it. The CV PDF has its own list in `cv/hjk_cv.tex` (section *(Co-)supervision*), so add the student there too.
 
-**Replace the CV PDF.** Upload the new file as `cv/hjk_cv.pdf` (same name), using **Add file → Upload files** on github.com.
+**Update the CV.** Edit `cv/hjk_cv.tex` on github.com. The PDF is rebuilt every time the site is published, and its publication lists are filled in automatically from the Publications page, so merging a publication pull request updates the CV too. Never edit the paper lists in the `.tex` file; footnotes for individual papers go in `cv/publication-notes.txt`. If the LaTeX fails to compile, the site still publishes, with the previous `cv/hjk_cv.pdf`; the error is in the **Actions** tab under **Publish site**.
 
 **Replace the photo.** Upload a new `img/HJK_photo.jpg`. Keep it small, around 600 px tall.
 

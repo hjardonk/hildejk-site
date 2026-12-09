@@ -1,5 +1,5 @@
 # Publishes the files in this repository to hildejk.xyz on every change to main.
-# There is no build step: the HTML files are served exactly as they are.
+# The HTML files are served exactly as they are; the only build step is the CV PDF.
 name: Publish site
 
 on:
@@ -25,6 +25,30 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # Rebuild the CV PDF so its publication list matches publications/index.html.
+      # If anything here fails, the CV PDF already in the repository is published instead.
+      - name: Keep a copy of the committed CV PDF
+        run: cp cv/hjk_cv.pdf "$RUNNER_TEMP/hjk_cv.pdf"
+      - name: Write the CV publication list from the publications page
+        id: cvlist
+        continue-on-error: true
+        run: python3 .github/scripts/cv_publications.py
+      - name: Compile the CV
+        id: cvbuild
+        if: steps.cvlist.outcome == 'success'
+        continue-on-error: true
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: cv
+          root_file: hjk_cv.tex
+      # A LaTeX error can leave a broken or missing PDF behind, so put the committed one back.
+      - name: Restore the committed CV PDF if the build failed
+        if: steps.cvlist.outcome != 'success' || steps.cvbuild.outcome != 'success'
+        run: |
+          echo "::warning::The CV did not compile; publishing the committed cv/hjk_cv.pdf instead."
+          sudo cp "$RUNNER_TEMP/hjk_cv.pdf" cv/hjk_cv.pdf
+      - name: Remove LaTeX working files from the published site
+        run: sudo rm -f cv/*.aux cv/*.log cv/*.out cv/*.fls cv/*.fdb_latexmk cv/publications.tex
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .

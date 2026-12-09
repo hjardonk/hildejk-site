@@ -1,3 +1,11 @@
 pr-body.md
 .DS_Store
 __pycache__/
+
+# CV build files (the CV PDF is rebuilt on every publish)
+cv/publications.tex
+cv/*.aux
+cv/*.log
+cv/*.out
+cv/*.fls
+cv/*.fdb_latexmk

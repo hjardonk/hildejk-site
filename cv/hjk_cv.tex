@@ -1,0 +1,504 @@
+
+\documentclass[10pt,a4paper]{extarticle}
+
+% ---------- Encoding and typography ----------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+
+% ---------- Page layout ----------
+\usepackage{geometry}
+\geometry{margin=2.0cm}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\cfoot{\thepage}
+
+% ---------- Lists, tables, bibliography ----------
+\usepackage{enumitem}
+\usepackage{etaremune}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multicol}
+\usepackage{eurosym}
+\usepackage{needspace}
+
+% ---------- Colour and links ----------
+\usepackage[dvipsnames]{xcolor}
+\definecolor{HJKblue}{RGB}{20,55,95}
+\definecolor{HJKgray}{RGB}{90,90,90}
+\definecolor{HJKlight}{RGB}{245,247,250}
+\usepackage[colorlinks=true, pdfstartview=FitV,
+linkcolor=HJKblue, citecolor=HJKblue, urlcolor=HJKblue]{hyperref}
+
+% ---------- Section styling ----------
+\usepackage[]{titlesec}
+\titleformat{\section}
+  {\Large\bfseries\color{HJKblue}}
+  {}{0pt}{}
+  [\vspace{0.1em}\titlerule]
+\titleformat{\subsection}
+  {\large\bfseries\color{HJKblue}}
+  {}{0pt}{}
+\titlespacing*{\section}{0pt}{1.3em}{0.8em}
+\titlespacing*{\subsection}{0pt}{1.0em}{0.35em}
+
+% ---------- CV helpers ----------
+\setlength{\parindent}{0pt}
+\emergencystretch=1.5em % lets long author lists and titles break without overfull lines
+\setlength{\parskip}{0.25em}
+\setlength{\tabcolsep}{8pt}
+\setlist[itemize]{leftmargin=*, itemsep=0.25em, topsep=0.25em}
+
+\newcommand{\HJK}{H. Jard\'on-Kojakhmetov}
+\newcommand{\cvsection}[1]{\Needspace{6\baselineskip}\section*{#1}}
+\newcommand{\cvsubsection}[1]{\Needspace{4\baselineskip}\subsection*{#1}}
+\newcolumntype{L}{>{\raggedleft\arraybackslash}p{2.8cm}}
+\newcolumntype{R}{>{\raggedright\arraybackslash}X}
+
+\begin{document}
+
+% ---------- Header ----------
+{\Huge\bfseries Hildeberto Jard\'on Kojakhmetov}\\[0.35em]
+{\large Assistant Professor, University of Groningen}\\[0.35em]
+{\small\color{HJKgray}Last updated: \today}\\[0.35em]
+{\color{HJKgray}Dynamical Systems, Geometry \& Mathematical Physics, Bernoulli Institute}\\[0.5em]
+\href{mailto:h.jardon.kojakhmetov@rug.nl}{\texttt{h.jardon.kojakhmetov@rug.nl}}
+\quad $\vert$ \quad
+\url{https://hildejk.xyz}
+\quad $\vert$ \quad
+Groningen, The Netherlands
+
+\vspace{1.0em}
+\colorbox{HJKlight}{%
+\begin{minipage}{0.965\textwidth}
+\small
+Research in geometric and singular perturbation methods for nonlinear dynamical systems, with emphasis on slow-fast dynamics, geometric desingularization, bifurcation theory, and network dynamical systems. Applications include mathematical biology, control, collective dynamics, and higher-order network models.
+\end{minipage}}
+\vspace{1.0em}
+
+\cvsection{Contact}
+\begin{tabularx}{\textwidth}{@{}L R@{}}
+Name & Hildeberto Jard\'on Kojakhmetov\\[0.4em]
+Address & University of Groningen; Faculty of Science and Engineering; Dynamical Systems, Geometry \& Mathematical Physics, Bernoulli Institute; Nijenborgh 9; 9747 AG Groningen; The Netherlands\\[0.4em]
+E-mail & \href{mailto:h.jardon.kojakhmetov@rug.nl}{\texttt{h.jardon.kojakhmetov@rug.nl}}\\[0.4em]
+Personal webpage & \url{https://hildejk.xyz}
+\end{tabularx}
+
+\cvsection{Employment}
+
+
+
+\noindent \begin{tabular}{ll}
+
+{05/2020 - } &  \textit{Assistant Professor} (tenured since 2024, \emph{ius promovendi} since 2026)\\
+& Dynamical Systems, Geometry, and Mathematical Physics \\
+& Bernoulli Institute,
+University of Groningen\\[1ex]
+
+{03/2019 - 04/2020} & \emph{Alexander von Humboldt fellow}  \\
+%& Alexander von Humboldt Postdoctoral Fellowship\\
+& Technical University of Munich\\
+& \textit{Host:} Prof. Dr. Christian Kuehn \\
+& \textit{Research topic:} Multiple time scale dynamical and control systems \\[1ex]
+
+{03/2018 - 02/2019} & \emph{Technical University Foundation fellow} \\
+& Technical University of Munich\\
+& \textit{Host:} Prof. Dr. Christian Kuehn \\
+& \textit{Research topic:} Slow-fast consensus networks \\[1ex]
+
+{07/2017 - 02/2018} & \emph{Postdoctoral researcher}\\
+& University of Groningen\\
+& \textit{Supervisor:} Prof. Dr. Bert Poolman \\
+& \textit{Research topic:} Mathematical and computational models for a synthetic cell\\[1ex]
+
+{07/2015 - 06/2017} & \emph{Postdoctoral researcher}\\ & University of Groningen\\
+& \textit{Supervisor:} Prof. Dr. ir. Jacquelien M.A. Scherpen\\
+&  \textit{Research topic:} Stabilization of slow-fast systems at non-hyperbolic points\\[1ex]
+
+{09/2009 - 07/2011} & \emph{Lecturer} at the National Polytechnic Institute, \\
+    & Mexico City, Mexico.\\[1ex]
+
+% {09/2007 - 07/2008} & \emph{Designer} at NISSAN Mexicana, Toluca, Mexico.\\[1ex]
+
+% {11/2006 - 02/2007} & \emph{Designer} at Bosch-Rexroth, Mexico City, Mexico.\\
+\end{tabular}	
+
+% Education:
+\cvsection{Education}
+
+
+\noindent\begin{tabular}{lll}
+\bfseries{PhD} & 08/2011 - 06/2015 & Mathematics, University of Groningen, The Netherlands.\\[-2ex]
+% 	& & Thesis: ``Classification of constrained differential equations \\
+% 	& &  embedded in the theory of slow fast systems''\\[-2ex]
+	& &\\
+	& & \textbf{Promotors}: Prof. Dr. Henk W. Broer and Prof. Dr. Gert Vegter.\\
+    & & \\
+
+    \bfseries{MSc} & 08/2008 - 10/2010 & Automatic Control, CINVESTAV, Mexico.\\[-2ex]
+    % & & Thesis: ``Discrete control of Hill systems'' (in Spanish). \\
+	& & \\
+	& & \textbf{Supervisor}: Prof. Dr. Joaqu\'in Collado.\\
+    & & \\
+    
+	\bfseries{BSc} & 08/2002 - 07/2007 & Mechatronic Engineering, National Polytechnic Institute, Mexico.
+% 	& & Thesis: ``Development, modeling and control of a biped  \\
+%     & & humanoid robot'' (in Spanish).
+	
+\end{tabular}
+
+%%% Publications:
+
+\cvsection{Publications}
+
+%\textbf{Summary.} Peer-reviewed journal articles, conference proceedings, edited volumes, and preprints in slow-fast dynamics, geometric desingularization, network dynamical systems, control, and mathematical biology.
+
+% The lists below are generated from publications/index.html by
+% .github/scripts/cv_publications.py (run it before compiling locally).
+\input{publications}
+
+\cvsubsection{Journal articles}
+\pubsJournal
+
+\cvsubsection{Conference proceedings}
+\pubsConference
+
+\cvsubsection{Preprints and works in progress}
+\pubsPreprint
+
+\cvsubsection{Books and book chapters}
+\pubsBooks
+
+\cvsubsection{Abstracts}
+\begin{etaremune}
+\item Hadi Taghvafard, \HJK~ and Ming Cao. Analysis of a biochemical oscillator model describing the developmental stage of myxobacteria, Benelux Meeting, 2017.
+\item \HJK, M. Mu\~noz-Arias  and Jacquelien M.A. Scherpen, \emph{Slow-fast Port-Hamiltonian mechanical systems}, Benelux meeting 2017.
+\item \HJK~ and Jacquelien M.A. Scherpen, \emph{Stabilization of planar slow-fast systems at a non-hyperbolic point}, Benelux meeting 2016.
+\item \HJK, M. Mu\~noz-Arias and Jacquelien M.A. Scherpen, \emph{Control of a flexible-joint manipulator with only position measurements: a port-Hamiltonian approach}, Benelux meeting 2016.
+\end{etaremune}
+
+\cvsection{Talks}
+
+\begin{itemize}[leftmargin=*]
+    \item Invited:
+\begin{etaremune}
+
+\item Adaptive networks with nilpotent singularities, VU Amsterdam, 2026.
+
+\item \emph{On nilpotent singularities of Network Dynamics}, ENOC2024, Delft, The Netherlands on July 22-26, 2024.
+
+\item \emph{Blowing Up Adaptive Networks}, Applied Math Seminar, Utrecht, March 14, 2024.
+
+\item \emph{On Singularities of Network Dynamics}, Mathematical Sciences Seminar Series 2023-24, University College Cork, 2024.
+
+\item \emph{On singularities of slowly adaptive networks}, International Workshop: 
+Dynamics in Coupled Network Systems 
+November 20 - 22, 2023 — Berlin, 2023
+
+\item \emph{Stable chimera states}, SIAM-DS, Portland, Oregon, 2023
+
+\item \emph{Introducci\'on a la teor\'ia geom\'etrica de perturbaciones singulares}, UAM-Iztapalapa, Mexico, January 2023.
+
+\item \emph{Slow-fast dynamical systems}, PhD Days, 2022
+
+\item \emph{Controlling Canard Cycles}, Leiden / VU Amsterdam / Delft Joint Seminar, 2021.
+\item \textit{Delayed loss of stability in slow-fast systems}. NDNS+ Twente (online) Workshop 2020, June 2020. 
+\item \textit{On the geometric theory of dynamical systems with multiple time scales:
+challenges and perspectives.}. University of Groningen, November 2019. 
+
+\item \textit{Dynamic consensus networks with two time scales}. 16th International Workshop on Complex Systems and Networks, TU Berlin, September 2019.
+
+\item \textit{Dynamic consensus networks with two time scales}. University of Groningen, September 2019. 
+
+\item \textit{Some applications of geometric singular perturbation theory to control theory}. Equadiff 2019.
+
+\item \textit{Ecuaciones diferenciales ordinarias singularmente perturbadas}. Seminario de investigaci\'on UPIITA-IPN, Mexico City, Mexico, June 2019.
+
+\item \textit{The blow-up method for fast-slow systems}. AG Mathematische Physik, Friedrich-Alexander-Universit{\"a}t Erlangen-N{\"u}rnberg, February 2019.
+
+\item \textit{Control of slow-fast systems at non-hyperbolic points}. Regelungstechnisches Seminar, Technical University of Munich, November 2018.
+
+\item \textit{Slow-fast systems beyond normal hyperbolicity}. University of Groningen Seminar, University of Groningen, October 2018.
+
+\item \textit{Control of slow-fast systems}. Metropolitan Autonomous University, Mexico City, Mexico, June 2018.
+\item \textit{Slow-fast systems beyond normal hyperbolicity}. Mexican Mathematicians in the World: Perspectives and Recent Contributions, BIRS-Oaxaca, June 2018.
+\item \textit{Normal forms of slow-fast systems}. Oberseminar, Technical University of Munich, April 2018.
+\item \textit{Slow-fast systems and constrained differential equations. } Metropolitan Autonomous University, Mexico City, Mexico, July 2016.
+\item \textit{Slow-fast systems and constrained differential equations.} TU Wien, Austria, April 2016.
+
+\end{etaremune}
+
+\item Contributed:
+
+\begin{etaremune}
+\item \textit{Controlling canard cycles}. 10th European Nonlinear Dynamics Conference (ENOC 2022).
+
+\item \textit{Dynamic networks with two time scales}. SIAM Conference on Applications of Dynamical Systems, 2019.
+
+\item \textit{Control of slow-fast systems at non-hyperbolic points}. 13th International Young Researchers Workshop on Geometry, Mechanics and Control, University of Coimbra, December 2018.
+
+\item \textit{On $A_k$ slow-fast systems.}  ``Advances in Qualitative Theory of Differential Equations'',  Universitat Rovira i Virgili, Spain, 2015. 
+
+
+\item \textit{Normal forms of constrained differential equations with 3 parameters.} Floris Takens seminar, Nov. 2013, University of Groningen.
+
+\end{etaremune}
+\end{itemize}{}
+
+
+\newpage
+\cvsection{Grants and fellowships}
+
+
+\begin{itemize}
+    \item As PI or main grantee:\\
+    
+    \noindent\begin{tabular}{ll}
+    2024 & CogniGron Crossdisciplinary grant \\
+    &(funded by Ubbo Emmius-University of Groningen)\\[1ex]
+    2019 & DAAD Travel Grant to attend SIAM-DS 2019\\[1ex]
+    05/2019 -- 05/2021 & Alexander von Humboldt Postdoctoral Fellowship\\[1ex]
+    2018 & Marie-Curie EuroTechPostdoc\\
+    & $^*$Declined to accept the Alexander von Humboldt Postdoctoral Fellowship\\[1ex]
+	03/2018 -- 02/2019 & Technical University Foundation Fellowship (TUFF, TUM) \\[1ex]
+	03/2017 & Research Opportunities Week (ROW, TUM) \\[1ex]
+	2011 -- 2015 & CONACyT grant for PhD studies.\\[1ex]
+	2008 -- 2010 & CONACyT grant for M.Sc studies.\\[1ex]
+\end{tabular}
+    
+    \item As co-PI, host, or collaborator:\\
+    
+    \noindent\begin{tabular}{ll}
+    % 2021 & Math+ (Berlin Mathematics Research Center) grant to fund a PhD student\\
+    % & PI's: M. Engel and J. Heitzing\\
+    % & \underline{PhD student}:\\ [2ex]
+    2021 & CSC-RUG PhD scholarship grant, Chinese Scholarship Council and University of Groningen\\
+    & \underline{Awardee:} Shaoxuan Cui\\[2ex]
+    2020 & DSSC-PhD scholarship grant, University of Groningen\\
+    & \underline{Awardee:} Luis Guillermo Venegas Pineda
+%     2019 & DAAD Travel Grant to attend SIAM-DS 2019\\[1ex]
+%     05/2019 -- 05/2021 & Alexander von Humboldt Postdoctoral Fellowship\\[1ex]
+%     2018 & Marie-Curie EuroTechPostdoc\\
+%     & $^*$Declined to accept the Alexander von Humboldt Postdoctoral Fellowship\\[1ex]
+% 	03/2018 -- 02/2019 & Technical University Foundation Fellowship (TUFF, TUM) \\[1ex]
+% 	03/2017 & Research Opportunities Week (ROW, TUM) \\[1ex]
+% 	2011 -- 2015 & CONACyT grant for PhD studies.\\[1ex]
+% 	2008 -- 2010 & CONACyT grant for M.Sc studies.\\[1ex]
+\end{tabular}
+\end{itemize}
+
+
+% \subsection*{Computational skills}
+% \vspace{-0,5cm}
+% \noindent\rule{\textwidth}{0.4pt}
+% \vspace{0,15cm}
+
+% \begin{itemize}[leftmargin=*]
+% \item Mathematical Software and Programming: Python, MatLab/Octave, Mathematica, Maple, Julia
+% \item Operating Systems: MS Windows, Linux
+% \item Text Processing : \LaTeX, MS Office
+% %\item CAD/CAM/CAE: SolidWorks, I-DEAS\textbf{}, ANSyS, AutoCAD
+% \end{itemize}
+
+% \subsection*{Languages}
+% \vspace{-0,5cm}
+% \noindent\rule{\textwidth}{0.4pt}
+% \vspace{0,15cm}
+
+% \noindent	Spanish (Native), English (Fluent), German (Intermediate-B2), Dutch (Basic), French (Basic).
+
+
+\cvsection{(Co-)supervision \& mentoring}
+
+\subsubsection*{PhD:}
+{\footnotesize{(A $^*$ denotes that the student has graduated, and a $^\dagger$ denotes that I am the main/first supervisor, otherwise my role is as a co-supervisor)}}
+\begin{itemize}[leftmargin=*]
+    \item Ah\'ida Ort\'iz, Autonomous Metropolitan University, UAM, Mexico, 2025- (with M. Alvarez)
+    \item $^\dagger$Floor Schipper, University of Groningen, 2024- (with M. Cao)
+    \item $^\dagger$Henrieke Krijgsheld, University of Groningen, 2024- (with M.Cao)
+     \item Tangwei Cao, University of Groningen, 2025-2029 (with M.  
+     Cao)
+    \item $^{*,\dagger}$Shaoxuan Cui, University of Groningen, 2022-2026 (with H. Waalkens and M. Cao)
+    \item $^{*,\dagger}$Riccardo Bonetto, University of Groningen, 2021-2025 (with H. Waalkens and H. Jaeger)
+    \item $^{*,\dagger}$Luis Venegas, University of Groningen, 2020-2024 (with M. Cao)
+    %\item Dirk Doorakkers, University of Groningen, 2020-2024 (with H. Jaeger) 
+    \item $^*$Maximilian Steinert, Technical University of Munich, 2020-2026 (with C. Kuehn)
+\end{itemize}
+
+\subsubsection*{Master:}
+\begin{itemize}[leftmargin=*]
+
+
+
+\item Naomi Wijnia. ``Building bridges between high school and university: Adapting the Dutch vwo Wiskunde B curriculum to make students better prepared for linear algebra at Dutch universities'', RUG, 2025.
+
+\item Ramsay Duff. ``Bifurcations in the two-node and three-node cases of the Nonlocal Hopping Model'', RUG, 2024.
+
+\item Milou Aukes. ``On bifurcations of coupled pendula'', RUG, 2024
+
+\item Albert Silvans. ``Complex Dynamics of Magnetic Billiards in a 2-Torus'', RUG, 2023 (Main supervisor: Marcello Seri).
+
+\item Harsha Kumar. ``Bifurcations on and Symmetrization of Digraphs", TUM, 2019. (with C. Kuehn) 
+\item Tomoyuki van Ouwendorp. ``Passivity analysis of a bursting neuron", RUG, 2016. (with J. M. A. Scherpen) 
+\end{itemize}
+
+
+
+\subsubsection*{Bachelor:}
+\begin{itemize}[leftmargin=*]
+
+\item Joel de Haan S\'anchez. ``Continuous time implementation of Spiking Phase Locked Loops for frequency detection'', RUG, 2026.
+
+\item Teun Silvius. ``Persistence of Non-Trivial Equilibria under Approximated Vector Fields'', RUG, 2026.
+
+\item Aimilia Kokkinofta. ``Coupling Mechanisms in Central Pattern Generators: A Two-Neuron
+FitzHugh–Nagumo Model'', RUG, 2025.
+
+\item Anirudh Ranganatha. ``Analysis on Phase-Locking in Interacting Theta Neurons'', RUG, 2025.
+
+\item Ivet Stanislavova. ``Analysis of an Adaptive Theta-Neuron Model'', RUG, 2024.
+
+\item Naomi Wijnia. Old Institutions with Old Habits, Research into Teaching University Mathematics, Including
+Lecture Notes on Holomorphic Differential Equations based on
+the Findings of 21st Century Researchers on Education. RUG, 2023. 
+
+%\item Luckshika Arudchandran, ``On some universal features of epidemic dynamics'', Research Summer, 2021.
+
+\item Timo Hilverts, “The Kuramoto model on homogeneous ring networks for conformists and contrarians”, RUG, 2022.
+
+\item Milou Aukes. “The Kuramoto model on ring networks of homogeneous phase-oscillators”, RUG, 2022
+
+\item Sharon Verhoeff. ``Numerical algorithms for parametric resonance'', RUG, 2017. (with B. Jayawardhana) 
+\item Casper Stork. ``Modelling and simulation of a piezoelectric cantilever beam'', RUG, 2017. (with B. Jayawardhana) 
+\item Jorick Wold. ``FEA of a piezoelectric cantilever for power generator applying parametric resonance'', RUG, 2017. (with B. Jayawardhana) 
+\item Martijn Kamphuis. ``A port-Hamiltonian approach to Gas Metal Arc Welding'', RUG, 2017. (with M. Mu\~noz Arias) 
+\item Vincent Samallo. ``Visual-based control for a 2DOF robotic arm'', RUG, 2016. (with J. M. A. Scherpen) 
+\item Thomas Wesselink. ``Controller design for flexible-joint robots: Designing and testing a controller based on the port-Hamiltonian framework and model reduction techniques'', RUG, 2016. (with J. M. A. Scherpen) 
+\item Renate Bijker. ``Improvement of a wind farm operation system'', RUG, 2016. (with J. M. A. Scherpen and J. Barradas) 
+\end{itemize}
+
+% \textbf{\subsubsection*{Bachelor thesis projects at the National Polytechnic Institute (UPIITA-IPN, Mexico)}
+% \begin{itemize}[leftmargin=*]
+
+% \item Erik Hutr\'on-Ram\'rez, Victor Hugo Perea-Rivera, and Jacobo de Jes\'us Romero-Anaya, ``Prototipo de Sistema Modular Did\'actico para el Aprendizaje de T\'opicos de Ingenier\'ia Mecatr\'onica", 2010.
+% \item Karla Vega-Espino, ``Dise\~no, modelado y construcci\'on de un brazo rob\'otico antropom\'orfico did\'actico de 6 grados de libertad", 2011.
+% \item Miguel Ochoa-Navarrete, ``Incorporaci\'on de un control de velocidad a un Helic\'optero de radio-control", 2011.
+% \item Johan Michele Mart\'inez-Garc\'ia, ``Veh\'iculo aut\'onomo seguidor de trayectoria variable", 2011.
+% \item \'Alvaro Fernando Becerril-Mart\'inez, Adriana Dulce G\'omez-Rosal, Mario Alberto Pe\~na-Romo, and Juan Carlos Rodr\'iguez-Esquivel, ``Dise\~no, construcci\'on y control del prototipo de un robot de 3 grados de libertad de arquitectura semi-abierta", 2011.
+% \item Armando Baca-S\'anchez, Said Ba\~nos-Cuevas, and Jonatan Asbel Pastrana-Alcal\'a, ``Prototipo Mecatr\'onico de Sistema CNC port\'atil para la manufactura de PCBs", 2011.
+
+% \end{itemize}}
+
+\cvsection{Teaching}
+
+% \subsection*{Certificates}
+% \begin{itemize}
+% \item BKO ((Dutch) University Teaching Qualification) To be completed in June/July 2017.\textbf{}
+% \end{itemize}
+
+\cvsubsection{At the University of Groningen}
+\begin{itemize}[leftmargin=*]
+    \item Multivariable Analysis (Bachelor Course, 2022/2023, 2023/2024, 2024/2025, 2025/2026, 2026/2027)
+    \item Singularity Theory (Master Course, 2025)
+    \item Perturbation Theory (Master Course, 2022, 2024, 2026)
+    \item Hamiltonian Mechanics (Master Course, 2023)
+	\item Calculus 1 (Bachelor Course, 2020, 2021)
+	\item Caput Dynamical Systems and Chaos (Master Course, 2020, 2021)
+	\item Project Chaos Theory (Bachelor Course, 2020/2021, 2021/2022)
+	\item Mechatronics (Bachelor Course, 2015/2016, 2016/2017 and 2017/2018)
+    %\item Signals and Systems (as TA, Bachelor Course, 2016)
+\item Modeling and Control of Complex Nonlinear Engineering Systems (as TA, Master Course, 2016)
+\end{itemize}
+
+\cvsubsection{At the National Polytechnic Institute (2009--2011, UPIITA-IPN, Mexico)}
+\begin{itemize}[leftmargin=*]
+	\item Electric Machines (Bachelor Course, 1 term)
+	\item Control of electric machines (Bachelor Course, 2 terms)
+	\item Robotics 1 (Bachelor Course, 3 terms)
+	\item Robotics 2 (Bachelor Course, 3 terms)
+\end{itemize}
+
+
+
+%\newpage
+
+\cvsection{Service to the community}
+
+
+\subsubsection*{Review:}
+
+Regular and Chaotic Dynamics $\bullet$ Nonlinear Dynamics $\bullet$ Nonlinearity $\bullet$ Mathematical Reviews of the AMS $\bullet$ Applied Mathematics and Computation $\bullet$ International Journal of Robust and Nonlinear Control $\bullet$ European Journal of Control $\bullet$ Journal of Dynamical and Control Systems
+$\bullet$ Conference on Decision and Control $\bullet$ Control Systems Letters (L-CSS) $\bullet$ Automatica $\bullet$ Systems \& Control Letters $\bullet$ Nonlinear Analysis: Hybrid Systems $\bullet$ SIAM Journal on Applied Dynamical Systems $\bullet$ Journal of Nonlinear Science
+
+\subsubsection*{(co-)Organizer:}
+\begin{itemize}[leftmargin=*]
+
+\item Summer school on ``Multiscale Modeling and its Applications", RUG, 2025
+    
+    \item Summer school on ``Multiscale Modeling and its Applications", RUG, 2023
+    
+    \item SIAM-DS mini-symposium ``Methods for Large but Finite-Size Dynamic Networks'', 2023.
+    
+    \item BIRS-Workshop ``Topics in multiple time scale dynamics'', BIRS-Banff, 2022.
+    
+    \item Mini-symposium ``Multiple time scale dynamics and applications'', Dynamic Days Europe, 2021.
+
+   \item SIAM-DS mini-symposium ``New Directions in Multiple Time Scale Dynamics'', 2019.
+   
+\end{itemize}
+
+
+% \subsubsection*{Management roles:}
+% \begin{itemize}[leftmargin=*]
+%     \item co-Project Team Leader for the IGSSE-SEND project. PI's:  prof. C. Kuehn (TUM), prof. E.A. Martens (DTU) and prof. S. Lehmann (DTU).
+% \end{itemize}
+
+
+
+\subsubsection*{PhD defense committee:}
+\begin{itemize}[leftmargin=*]
+
+\item Dijs de Neeling, \emph{Keplerian black holes and gravitating goldstones}. Promotors: Diederik Roest (RUG), Holger Waalkens (RUG), and Marcello Seri (RUG). University of Groningen, 2024. 
+
+\item Federico Zadra, \emph{Topics in contact Hamiltonian systems}. Promotors: Holger Waalkens (RUG), and Marcello Seri (RUG). University of Groningen, 2023. 
+
+    \item Thomas Zacharis, \emph{Geometric singular perturbation theory for reaction-diffusion systems}. Promotors: Nikola Popovic (Edinburgh), and Mariya Ptashnyk (Herriot-Watt). University of Edinburgh, 2023. 
+    
+    \item Yiorgos Patsios, \emph{Geometry of jump-induced
+mixed-mode oscillations and topological horseshoes in three-dimensional slow-fast systems}. Promotors: Renato Huzak (Hasselt), Peter de Maesschalck (Hasselt), and Nikola Popovic (Edinburgh). Hasselt University, 2022.
+    
+\item Luke Gong, \emph{Emergent Dynamic Behaviors in Complex Social and Ecological Systems: A Co-Evolutionary Game-Theoretic Approach}. Promotors:  M. Cao (RUG), and B. Jayawardhana (RUG), University of Groningen, 2022.
+
+
+    \item Rodolfo Reyes-Baez. \textit{Virtual contraction and passivity based control of nonlinear mechanical systems}. Promotors: prof. dr. Arjan van der Schaft and prof. dr. ir. Bayu Jayawardhana, University of Groningen, 2019. 
+\end{itemize}
+
+
+
+% \subsection*{Co-authors}
+% \vspace{-0,5cm}
+% \noindent\rule{\textwidth}{0.4pt}
+% \vspace{0,15cm}
+
+% \begin{multicols}{2}
+% \begin{itemize}
+%     \item Henk Broer (RUG)
+%     \item Ming Cao (RUG)
+%     \item Joaqu\'in Collado (CINVESTAV)
+%     \item Maximilian Engel (TUM)
+%     \item Christian Kuehn (TUM)
+%     \item Xia Liu
+%     \item Dunstano del Puerto (UdG)
+%     \item Robert Roussarie (U. Bourgogne)
+%     \item Jacquelien Scherpen (RUG)
+%     \item Peter Szmolyan (TU Wien)
+%     \item Hadi Taghvafard (U Leiden)
+    
+% \end{itemize}
+% \end{multicols}
+
+\end{document}

@@ -1,0 +1,4 @@
+# Footnotes for the CV publication list (cv/hjk_cv.tex).
+# One per line: DOI = note text. Lines starting with # are ignored.
+10.1109/LCSYS.2018.2832539 = The contents of this paper were also selected by the CDC 57 (2018) Program Committee for presentation at the Conference.
+10.1109/LCSYS.2017.2703983 = The contents of this paper were also selected by the CDC 56 (2017) Program Committee for presentation at the Conference.
