@@ -33,3 +33,5 @@ jobs:
           commit-message: Update publications from OpenAlex
           title: Publication updates
           body-path: pr-body.md
+          assignees: hjardonk
+          reviewers: hjardonk
