@@ -25,14 +25,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      # Rebuild the CV PDF so its publication list matches publications/index.html.
+      # Rebuild the CV PDF so its papers, students and courses match the website.
       # If anything here fails, the CV PDF already in the repository is published instead.
       - name: Keep a copy of the committed CV PDF
         run: cp cv/hjk_cv.pdf "$RUNNER_TEMP/hjk_cv.pdf"
-      - name: Write the CV publication list from the publications page
+      - name: Write the CV lists from the Publications, Mentoring and Teaching pages
         id: cvlist
         continue-on-error: true
-        run: python3 .github/scripts/cv_publications.py
+        run: python3 .github/scripts/cv_from_site.py
       - name: Compile the CV
         id: cvbuild
         if: steps.cvlist.outcome == 'success'
@@ -48,7 +48,7 @@ jobs:
           echo "::warning::The CV did not compile; publishing the committed cv/hjk_cv.pdf instead."
           sudo cp "$RUNNER_TEMP/hjk_cv.pdf" cv/hjk_cv.pdf
       - name: Remove LaTeX working files from the published site
-        run: sudo rm -f cv/*.aux cv/*.log cv/*.out cv/*.fls cv/*.fdb_latexmk cv/publications.tex
+        run: sudo rm -f cv/*.aux cv/*.log cv/*.out cv/*.fls cv/*.fdb_latexmk cv/publications.tex cv/mentoring.tex cv/teaching.tex
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .

@@ -4,6 +4,8 @@ __pycache__/
 
 # CV build files (the CV PDF is rebuilt on every publish)
 cv/publications.tex
+cv/mentoring.tex
+cv/teaching.tex
 cv/*.aux
 cv/*.log
 cv/*.out

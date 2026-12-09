@@ -62,9 +62,11 @@ Optional: add the site to [Google Search Console](https://search.google.com/sear
 
 **Add a paper by hand.** In `publications/index.html`, copy an existing `<li> … </li>` block, paste it at the top of the right section, and change the details. There is a ready-to-copy example in a comment at the top of the list.
 
-**Add a student.** In `mentoring/index.html`, copy one `<li> … </li>` line and edit it. The CV PDF has its own list in `cv/hjk_cv.tex` (section *(Co-)supervision*), so add the student there too.
+**Add a student.** In `mentoring/index.html`, copy one `<li> … </li>` line and edit it. The CV PDF picks it up automatically. In the grey note, `with Ming Cao` lists co-supervisors and `main supervisor: …` means you were not the main supervisor; the CV turns these into initials and the † mark. For PhD students, add `graduated …` inside the brackets once they defend.
 
-**Update the CV.** Edit `cv/hjk_cv.tex` on github.com. The PDF is rebuilt every time the site is published, and its publication lists are filled in automatically from the Publications page, so merging a publication pull request updates the CV too. Never edit the paper lists in the `.tex` file; footnotes for individual papers go in `cv/publication-notes.txt`. If the LaTeX fails to compile, the site still publishes, with the previous `cv/hjk_cv.pdf`; the error is in the **Actions** tab under **Publish site**.
+**Update the CV.** The CV PDF is rebuilt every time the site is published. Its papers, students and Groningen courses come from the Publications, Mentoring and Teaching pages, so edit those pages, never those lists in the `.tex` file. Everything else (positions, talks, grants, committees, ...) you edit in `cv/hjk_cv.tex` on github.com. Footnotes for individual papers go in `cv/publication-notes.txt`. In LaTeX, write `&`, `%` and `_` as `\&`, `\%` and `\_`. If the LaTeX fails to compile, the site still publishes, with the previous `cv/hjk_cv.pdf`, and the **Publish site** run in the **Actions** tab shows a warning.
+
+The CV web page (`cv/index.html`) is a short summary written by hand: when you add a position, grant or service role to the PDF, add it there too if it belongs in the summary.
 
 **Replace the photo.** Upload a new `img/HJK_photo.jpg`. Keep it small, around 600 px tall.
 
